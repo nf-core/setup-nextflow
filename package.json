@@ -57,7 +57,7 @@
     "@types/semver": "7.8.0",
     "@typescript-eslint/eslint-plugin": "8.79.0",
     "@typescript-eslint/parser": "8.79.0",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "ava": "8.6.1",
     "c8": "12.0.0",
     "eslint": "10.17.0",
